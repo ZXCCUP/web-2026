@@ -1,0 +1,103 @@
+body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background-color: #fff;
+    color: #262626;
+}
+
+.wrapper {
+    display: flex;
+    min-height: 100vh;
+}
+
+.logos {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.sidebar {
+    width: 80px;
+    border-right: 1px solid #dbdbdb;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 20px;
+}
+
+.nav-icons {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.icon {
+    font-size: 24px;
+    cursor: pointer;
+}
+
+.container {
+    flex-grow: 1;
+    max-width: 935px;
+    margin: 0 auto;
+    padding: 30px 20px;
+}
+
+.header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    margin-bottom: 44px;
+}
+
+.avatar {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 20px;
+    border: 1px solid #dbdbdb;
+}
+
+.name {
+    font-size: 28px;
+    font-weight: 400;
+    margin: 0 0 12px 0;
+}
+
+.description {
+    font-size: 14px;
+    max-width: 450px;
+    margin: 0 0 15px 0;
+    line-height: 1.5;
+}
+
+.stats {
+    background: #fafafa;
+    border: 1px solid #dbdbdb;
+    border-radius: 4px;
+    padding: 4px 12px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 3px;
+}
+
+.grid-item {
+    flex: 0 1 calc(33.333% - 18.7px);
+    aspect-ratio: 1 / 1;
+}
+
+.grid-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
